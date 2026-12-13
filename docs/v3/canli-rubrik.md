@@ -11,6 +11,7 @@ Sütunlar proje sahibinin belirttiği Codex geliştirme ayarlarını gösterir. 
 | Kayıtlı geliştirme süresi | 17 dk 03 sn | 2 sa 44 dk 14 sn | 55 dk 39 sn |
 | Toplam model token’ı | 36.517.627 | 311.653.894 | 190.201.155 |
 | Tahmini Standard API maliyeti | 5,43 USD | 67,57 USD | 42,16 USD |
+| Kayıtlı işlem moduna göre tahmini API maliyeti | 16,28 USD (Ultrafast) | 202,70 USD (Ultrafast) | 126,48 USD (Ultrafast) |
 | Sarayburnu FPS | 62,5 / 58,0 | 62,5 / 58,0 | 62,5 / 58,0 |
 | Karaköy FPS | 62,5 / 54,2 | 62,5 / 62,5 | 62,5 / 58,0 |
 | Rubrik ara toplamı | 32,50 / 80 | 53,50 / 80 | 58,75 / 80 |
@@ -19,9 +20,9 @@ Sütunlar proje sahibinin belirttiği Codex geliştirme ayarlarını gösterir. 
 
 - **V1 Lite** — 15.02.42–15.48.41 TSİ, prototipten ilk canlı doğrulamaya kadar iki sohbette 9 tamamlanmış tur ve 271 benzersiz model isteği. [Daha erken V1 kaynak kaydı](https://github.com/aatabarezz/marti/blob/0f72769/README.md#development-log)
 - **V2 Medium** — 16.02.10–21.20.00 TSİ, ilk V2 talebinden son canlı Karaköy kontrolüne kadar 25 tamamlanmış tur ve 1.319 benzersiz model isteği. İlk tur ortak V1/V2 yayın çalışmasını içerir ve V2 sütununa dahil edilmiştir. [Daha erken V2 yayın kaydı](https://github.com/aatabarezz/marti-play-v2/blob/584c854/README.md#v2-geli%C5%9Ftirme-kayd%C4%B1)
-- **V3 Ultra** — 21.41.44–23.02.29 TSİ, V3 başlangıcından resmî sayfanın canlı doğrulamasına kadar 5 ana tur. 626 model isteği ve token toplamı, paralel çalışan yardımcı ajanları da kapsar. [V3 geliştirme kaydı ve Ultrafast senaryosu](gelistirme-kaydi.md)
+- **V3 Ultra** — 21.41.44–23.02.29 TSİ, V3 başlangıcından resmî sayfanın canlı doğrulamasına kadar 5 ana tur. 626 model isteği ve token toplamı, paralel çalışan yardımcı ajanları da kapsar. [V3 geliştirme kaydı ve Ultrafast hesabı](gelistirme-kaydi.md)
 
-Süreler ana sohbetlerde tamamlanan turların toplamıdır. Token toplamları önbellekten okunan girdiyi içerir. Üç sütunun maliyeti, kayıtlardaki GPT‑6.2 Sol isteklerine aynı Standard API tarifesi uygulanarak tahmin edildi. Gerçek Codex faturası, araç ve barındırma giderleri kapsam dışındadır. Sürümler farklı kapsam ve sürelerde geliştirildi. [OpenAI model fiyatları](https://developers.openai.com/api/docs/models/gpt-6.2-sol)
+Süreler ana sohbetlerde tamamlanan turların toplamıdır. Token toplamları önbellekten okunan girdiyi içerir. Standard satırı üç sürüm için aynı GPT‑6.2 Sol tarifesini kullanır. İşlem modu satırı, V1, V2 ve V3’ün ana sohbetlerinde ve V3’ün yardımcı ajanlarında kayıtlı Ultrafast ayarını esas alır. 13 Aralık 2026’da geçerli 3× katsayısı yuvarlanmamış tutarlara uygulandı. İstek kayıtları uygulanan faturalama kademesini göstermiyor. Tutarlar tahmini API karşılıklarıdır. Codex faturası, araç ve barındırma giderleri kapsam dışındadır. Sürümler farklı kapsam ve sürelerde geliştirildi. [OpenAI model fiyatları](https://developers.openai.com/api/docs/models/gpt-6.2-sol)
 
 ## Canlı masaüstü FPS
 

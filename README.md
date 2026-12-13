@@ -33,6 +33,6 @@ Weather data is from [Open-Meteo](https://open-meteo.com/). Astronomy Engine and
 | Ana turların toplam süresi | **55 dk 39 sn** |
 | Toplam model token’ı | **190.201.155** |
 | Tahmini Standard API karşılığı | **42,16 USD** |
-| Tüm isteklere Ultrafast tarifesi uygulanırsa | **126,48 USD** |
+| Kayıtlı Ultrafast moduna göre tahmini API karşılığı | **126,48 USD** |
 
 Model, ayar ve fiyatlandırma ayrıntıları, tamamlanan V3 çalışmasının kapsamıyla birlikte kayıtlı. [Geliştirme kaydı](docs/v3/gelistirme-kaydi.md)

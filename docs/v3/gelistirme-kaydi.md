@@ -13,7 +13,7 @@ Kapsam, ayrı V3 çalışma alanının açılmasından resmî GitHub Pages adres
 | Önbelleksiz girdi | 2.634.710 |
 | Çıktı | 179.949 |
 | Standard tarifeyle tahmini model API karşılığı | **42,16 USD** |
-| Tüm isteklere Ultrafast tarifesi uygulanırsa | **126,48 USD** |
+| Kayıtlı Ultrafast moduna göre tahmini API karşılığı | **126,48 USD** |
 
 ## Kullanılan model ve ayarlar
 
@@ -24,6 +24,6 @@ Proje sahibinin belirttiği sürüm ayarları **V1 Lite**, **V2 Medium**, **V3 U
 | Ana sohbet | OpenAI GPT‑6.2 Sol (`gpt-6.2-sol`) | 319 | 99.523.247 | 20,45 USD |
 | Yardımcı ajanlar | OpenAI GPT‑6.2 Sol (`gpt-6.2-sol`) | 307 | 90.677.908 | 21,71 USD |
 
-Ana sohbetin beş turunda **Ultrafast** işlem modu kayıtlı. Dört ana turda ve sekiz ajan turunda **Ultra** akıl yürütme ayarı kayıtlı. İlk ana tur için akıl yürütme ayarı bulunmuyor. Ajan turlarının 46 dk 09 sn toplamı ana turlarla paralel ilerlediği için süreye ayrıca eklenmedi.
+Ana sohbetin beş turunda ve yedi yardımcı ajanın oturum ayarlarında **Ultrafast** işlem modu kayıtlı. Dört ana turda ve sekiz ajan turunda **Ultra** akıl yürütme ayarı kayıtlı. İlk ana tur için akıl yürütme ayarı bulunmuyor. Ajan turlarının 46 dk 09 sn toplamı ana turlarla paralel ilerlediği için süreye ayrıca eklenmedi.
 
-Maliyet, kayıtlı istekleri önbelleksiz girdi, önbellekten okunan girdi ve çıktı tarifeleriyle ayrı ayrı fiyatlandırır. 383 uzun bağlam isteğinde 272 bin token eşiği üstü tarife kullanıldı. Ultrafast tahmini, tüm isteklere 13 Aralık 2026 tarihindeki 3× katsayısının uygulandığı senaryodur. İstek başına faturalama kademesi kayıtta bulunmuyor. Tutarlar API fiyatı üzerinden tahmindir. Codex faturası, araç ve barındırma maliyetleri kapsam dışında. [OpenAI model fiyatlandırması](https://developers.openai.com/api/docs/models/gpt-6.2-sol)
+Maliyet, kayıtlı istekleri önbelleksiz girdi, önbellekten okunan girdi ve çıktı tarifeleriyle ayrı ayrı fiyatlandırır. 383 uzun bağlam isteğinde 272 bin token eşiği üstü tarife kullanıldı. Ultrafast tahmini, kayıtlı işlem moduna göre 13 Aralık 2026 tarihindeki 3× katsayısını tüm isteklere uygular. İstek başına faturalama kademesi kayıtta bulunmuyor. Tutarlar API fiyatı üzerinden tahmindir. Codex faturası, araç ve barındırma maliyetleri kapsam dışında. [OpenAI model fiyatlandırması](https://developers.openai.com/api/docs/models/gpt-6.2-sol)
