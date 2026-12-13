@@ -1,0 +1,15 @@
+# MARTI V3
+
+[Play MARTI V3](https://aatabarezz.github.io/marti-play-v3/) · [Archived V2](https://aatabarezz.github.io/marti-play-v2/) · [Archived V1](https://aatabarezz.github.io/marti-play/)
+
+The tiles and waterfront data are derived from OpenStreetMap, © OpenStreetMap contributors, under the [Open Database License](https://www.openstreetmap.org/copyright). The derived data is available in `tiles/` and `world.json`.
+
+Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved
+
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+The yellow-legged gull calls are by Cedric MROCZKO, from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yellow-legged_Gull_-_Larus_michahellis_michahellis.ogg). The trimmed, filtered mono excerpts in `audio/` retain the source [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/).
+
+Weather data is from [Open-Meteo](https://open-meteo.com/). Astronomy Engine and Three.js are distributed under their bundled MIT notices.
+
+[V2 release notes and measurements](https://github.com/aatabarezz/marti-play-v2)

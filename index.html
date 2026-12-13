@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MARTI V3 · İstanbul</title>
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">{"imports":{"astronomy-engine":"./astronomy.mjs","three":"./three/three.module.min.js","three/addons/":"./three/addons/"}}</script>
+</head>
+<body>
+<main id="flight" aria-label="İstanbul uçuş simülatörü">
+  <header><div class="brand">MARTI <span>İstanbul · V3</span></div><div class="flight-options"><select id="game-version" aria-label="Oyun sürümü"><option value="https://aatabarezz.github.io/marti-play/">V1</option><option value="https://aatabarezz.github.io/marti-play-v2/">V2</option><option value="./" selected>V3</option></select><select id="conditions" aria-label="Gökyüzü ve hava koşulları">
+    <option value="live">İstanbul şimdi</option><option value="day">Gündüz</option>
+    <option value="sunset">Gün batımı</option><option value="night">Gece</option>
+    <option value="fog">Sis</option><option value="storm">Sert rüzgâr</option>
+  </select><button id="reset" type="button">Yeniden başla</button><div class="conditions-status"><span id="weather"></span><span id="wind" title="Rüzgârın geldiği yön · ortalama / hamle"></span></div></div></header>
+  <section class="route" aria-label="Uçuş rotası">
+    <div id="count">ROTA</div><h1 id="target">Sarayburnu</h1><p id="distance" role="status">Dünya yükleniyor…</p>
+  </section>
+  <button id="wind-audio" type="button" aria-pressed="false">Oyun sesi</button>
+  <div id="reticle" aria-hidden="true">+</div>
+  <aside class="telemetry" aria-label="Uçuş verileri">
+    <div><output id="altitude">—</output><small>İRTİFA · M</small></div>
+    <div><output id="speed">—</output><small>YER HIZI · KM/SA</small></div>
+    <div><output id="bearing">—</output><small>YÖN · °</small></div>
+  </aside>
+  <footer><span><kbd>←</kbd><kbd>→</kbd> Dön <kbd>↑</kbd><kbd>↓</kbd> İrtifa <kbd>W</kbd><kbd>S</kbd> Hız</span><span><a href="https://open-meteo.com/">Hava · Open-Meteo</a> <span id="source"></span> · <a title="Cedric MROCZKO · CC BY-SA 4.0" href="https://commons.wikimedia.org/wiki/File:Yellow-legged_Gull_-_Larus_michahellis_michahellis.ogg">Martı kaydı</a></span></footer>
+  <div class="touch" aria-label="Dokunmatik uçuş kontrolleri">
+    <button data-key="ArrowLeft" aria-label="Sola dön">←</button><button data-key="ArrowRight" aria-label="Sağa dön">→</button>
+    <button data-key="ArrowUp" aria-label="Yüksel">↑</button><button data-key="ArrowDown" aria-label="Alçal">↓</button>
+    <button data-key="KeyW" aria-label="Hızlan">+</button><button data-key="KeyS" aria-label="Yavaşla">−</button>
+  </div>
+  <p id="error" role="alert" hidden></p>
+</main>
+<script>
+  const gameVersion=document.getElementById('game-version');
+  const currentVersion=gameVersion.value;
+  window.addEventListener('pageshow',()=>{ gameVersion.value=currentVersion; });
+  gameVersion.addEventListener('change',()=>{
+    if(gameVersion.value!==currentVersion) window.location.assign(gameVersion.value);
+  });
+</script>
+<script type="module" src="./main.mjs"></script>
+</body></html>
