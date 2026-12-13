@@ -2,6 +2,8 @@
 
 [Play MARTI V3](https://aatabarezz.github.io/marti-play-v3/) · [Archived V2](https://aatabarezz.github.io/marti-play-v2/) · [Archived V1](https://aatabarezz.github.io/marti-play/)
 
+V3 includes mapped streets, wind-driven waves, wave-driven ferry motion and night lighting at Galataport. [Ferry approach](https://aatabarezz.github.io/marti-play-v3/?view=baris-manco) · [Galataport cruise ship](https://aatabarezz.github.io/marti-play-v3/?view=galataport-cruise)
+
 The tiles and waterfront data are derived from OpenStreetMap, © OpenStreetMap contributors, under the [Open Database License](https://www.openstreetmap.org/copyright). The derived data is available in `tiles/` and `world.json`.
 
 Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved
