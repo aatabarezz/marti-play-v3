@@ -17,6 +17,8 @@ Kapsam, ayrı V3 çalışma alanının açılmasından resmî GitHub Pages adres
 
 ## Kullanılan model ve ayarlar
 
+Proje sahibinin belirttiği sürüm ayarları **V1 Lite**, **V2 Medium**, **V3 Ultra**. Aşağıdaki oturum kayıtları V3 geliştirme kapsamına ait. [Üç sürümün karşılaştırması](canli-rubrik.md)
+
 | Kullanım | Oturum kaydındaki model | İstek | Token | Standard API karşılığı |
 |---|---|---:|---:|---:|
 | Ana sohbet | OpenAI GPT‑6.2 Sol (`gpt-6.2-sol`) | 319 | 99.523.247 | 20,45 USD |

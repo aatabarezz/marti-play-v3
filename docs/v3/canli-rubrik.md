@@ -2,6 +2,10 @@
 
 13 Aralık 2026 TSİ. Oyun sürümleri V1 `9042e9b`, V2 `56d6551` motoru (`584c854` yayın dalı), V3 `1b5f766` ve V3 dünya paketi `34d892c4d5601195`. [V1](https://aatabarezz.github.io/marti-play/) · [V2](https://aatabarezz.github.io/marti-play-v2/) · [V3](https://aatabarezz.github.io/marti-play-v3/) · [Rubrik ölçütleri](rubrik-olcutleri.md)
 
+| Geliştirme ayarı | V1 | V2 | V3 |
+|---|---|---|---|
+| Codex (proje sahibinin beyanı) | Lite | Medium | Ultra |
+
 ## Canlı masaüstü FPS
 
 Aynı Apple M1 Mac, macOS 14.7.6, Chrome 158, ANGLE Metal, 1280 × 800 ve DPR 1. Aynı kamera rotası ve simülasyon saatiyle çalıştırıldı. V2/V3’te **Gündüz**, V1’de varsayılan gündüz kullanıldı. Her rota ve sürüm için 10 saniye ısınma, ardından üç ayrı 20 saniye kayıt. Her hücrede üç koşunun **medyan FPS / en yavaş %1 FPS** ortancası verilir. Test kamera ve zaman ölçümü yalnızca Chrome oturumuna eklendi. En yavaş %1 FPS, o gruptaki kare sürelerinin ortalamasının tersidir.

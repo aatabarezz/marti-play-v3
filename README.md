@@ -20,6 +20,8 @@ Weather data is from [Open-Meteo](https://open-meteo.com/). Astronomy Engine and
 
 [Üç sürümün FPS tablosu, rubrik puanları ve eş rota kareleri](docs/v3/canli-rubrik.md) · [Ham FPS ölçümleri](docs/v3/canli-fps.json)
 
+Geliştirmede kullanılan Codex ayarı **V1 Lite**, **V2 Medium**, **V3 Ultra**.
+
 ![Canlı V3’te Barış Manço, sert rüzgâr](docs/v3/screenshots/baris-manco-sert-ruzgar.png)
 
 [V3 Sarayburnu](docs/v3/screenshots/v3-sarayburnu.png) · [V3 Karaköy](docs/v3/screenshots/v3-karakoy.png) · [Galataport gece](docs/v3/screenshots/galataport-kruvaziyer-gece.png) · [Galata yakın modeli](docs/v3/screenshots/galata-kulesi.png) · [Balat sokakları](docs/v3/screenshots/balat-sokak.png)
