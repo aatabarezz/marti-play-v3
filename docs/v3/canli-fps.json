@@ -1,0 +1,199 @@
+{
+  "runs": {
+    "V1": {
+      "sarayburnu": [
+        {
+          "fps": [
+            62.5,
+            45.1
+          ],
+          "frames": 1245,
+          "draw": 75,
+          "triangles": 47226
+        },
+        {
+          "fps": [
+            62.5,
+            62.5
+          ],
+          "frames": 1250,
+          "draw": 75,
+          "triangles": 47782
+        },
+        {
+          "fps": [
+            62.5,
+            58
+          ],
+          "frames": 1249,
+          "draw": 75,
+          "triangles": 47782
+        }
+      ],
+      "karakoy": [
+        {
+          "fps": [
+            62.5,
+            54.2
+          ],
+          "frames": 1247,
+          "draw": 40,
+          "triangles": 58387
+        },
+        {
+          "fps": [
+            62.5,
+            54.2
+          ],
+          "frames": 1248,
+          "draw": 40,
+          "triangles": 58387
+        },
+        {
+          "fps": [
+            62.5,
+            54.2
+          ],
+          "frames": 1248,
+          "draw": 40,
+          "triangles": 58387
+        }
+      ]
+    },
+    "V2": {
+      "sarayburnu": [
+        {
+          "fps": [
+            62.5,
+            47.8
+          ],
+          "frames": 1237,
+          "draw": 108,
+          "triangles": 1822838
+        },
+        {
+          "fps": [
+            62.5,
+            58
+          ],
+          "frames": 1243,
+          "draw": 107,
+          "triangles": 1823158
+        },
+        {
+          "fps": [
+            62.5,
+            62.5
+          ],
+          "frames": 1246,
+          "draw": 108,
+          "triangles": 1822864
+        }
+      ],
+      "karakoy": [
+        {
+          "fps": [
+            62.5,
+            62.5
+          ],
+          "frames": 1247,
+          "draw": 108,
+          "triangles": 1327577
+        },
+        {
+          "fps": [
+            62.5,
+            62.5
+          ],
+          "frames": 1247,
+          "draw": 108,
+          "triangles": 1327437
+        },
+        {
+          "fps": [
+            62.5,
+            62.5
+          ],
+          "frames": 1248,
+          "draw": 108,
+          "triangles": 1327347
+        }
+      ]
+    },
+    "V3": {
+      "sarayburnu": [
+        {
+          "fps": [
+            62.5,
+            58
+          ],
+          "frames": 1243,
+          "draw": 93,
+          "triangles": 1879766
+        },
+        {
+          "fps": [
+            62.5,
+            50.8
+          ],
+          "frames": 1236,
+          "draw": 93,
+          "triangles": 1879910
+        },
+        {
+          "fps": [
+            62.5,
+            58
+          ],
+          "frames": 1244,
+          "draw": 93,
+          "triangles": 1879962
+        }
+      ],
+      "karakoy": [
+        {
+          "fps": [
+            62.5,
+            58
+          ],
+          "frames": 1240,
+          "draw": 98,
+          "triangles": 1373568
+        },
+        {
+          "fps": [
+            62.5,
+            58
+          ],
+          "frames": 1249,
+          "draw": 98,
+          "triangles": 1373364
+        },
+        {
+          "fps": [
+            62.5,
+            62.5
+          ],
+          "frames": 1242,
+          "draw": 98,
+          "triangles": 1373286
+        }
+      ]
+    }
+  },
+  "visual": {},
+  "ui": {
+    "V1": {
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+      "errors": []
+    },
+    "V2": {
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+      "errors": []
+    },
+    "V3": {
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+      "errors": []
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "base": "https://aatabarezz.github.io/marti-play-v3/",
+  "html": "https://aatabarezz.github.io/marti-play-v3/",
+  "chrome": {
+    "viewport": [
+      1280,
+      800
+    ],
+    "sampleSeconds": 8,
+    "version": "158.0.8127.109"
+  },
+  "ferry": {
+    "day": {
+      "view": "https://aatabarezz.github.io/marti-play-v3/?view=baris-manco&diagnostics&still",
+      "weatherWind": 4,
+      "modeledSea": {
+        "dominantWavelength": 18,
+        "waveStrength": 0.99,
+        "waveBlend": 0
+      },
+      "spans": {
+        "heaveMeters": 0.08022040127503338,
+        "pitchDegrees": 0.327696822829861,
+        "rollDegrees": 1.722115859388927
+      },
+      "camera": {
+        "position": [
+          1175,
+          36,
+          305
+        ],
+        "yaw": -1.51
+      },
+      "frames": 501,
+      "screenshot": "baris-manco-gunduz.png"
+    },
+    "storm": {
+      "view": "https://aatabarezz.github.io/marti-play-v3/?view=baris-manco&diagnostics&still",
+      "weatherWind": 16,
+      "modeledSea": {
+        "dominantWavelength": 48,
+        "waveStrength": 2.0100000000000002,
+        "waveBlend": 1
+      },
+      "spans": {
+        "heaveMeters": 0.7906758866568548,
+        "pitchDegrees": 3.1179796525476795,
+        "rollDegrees": 7.36567267528479
+      },
+      "camera": {
+        "position": [
+          1175,
+          36,
+          305
+        ],
+        "yaw": -1.51
+      },
+      "frames": 501,
+      "screenshot": "baris-manco-sert-ruzgar.png"
+    },
+    "berth": {
+      "view": "https://aatabarezz.github.io/marti-play-v3/?view=yanasma&diagnostics&still",
+      "horizontalDriftMeters": 0,
+      "position": [
+        -574.9998879704058,
+        0.09545750674416678,
+        -713.0021712222084
+      ],
+      "heading": -0.051539016800058374,
+      "speed": 0
+    }
+  },
+  "cruise": {
+    "day": {
+      "view": "https://aatabarezz.github.io/marti-play-v3/?view=galataport-cruise&diagnostics&still",
+      "position": [
+        353.39293074420357,
+        75,
+        -959.5519070683501
+      ],
+      "yaw": -0.6998928697192437,
+      "lighting": 0,
+      "condition": "day",
+      "localPixels": {
+        "region": {
+          "x": 480,
+          "y": 386,
+          "width": 326,
+          "height": 39
+        },
+        "warmBrightPixels": 26
+      },
+      "screenshot": "galataport-kruvaziyer-gunduz.png"
+    },
+    "night": {
+      "view": "https://aatabarezz.github.io/marti-play-v3/?view=galataport-cruise&diagnostics&still",
+      "position": [
+        353.39293074420357,
+        75,
+        -959.5519070683501
+      ],
+      "yaw": -0.6998928697192437,
+      "lighting": 1,
+      "condition": "night",
+      "localPixels": {
+        "region": {
+          "x": 480,
+          "y": 386,
+          "width": 326,
+          "height": 39
+        },
+        "warmBrightPixels": 2338
+      },
+      "screenshot": "galataport-kruvaziyer-gece.png"
+    },
+    "returnToDay": {
+      "view": "https://aatabarezz.github.io/marti-play-v3/?view=galataport-cruise&diagnostics&still",
+      "position": [
+        353.39293074420357,
+        75,
+        -959.5519070683501
+      ],
+      "yaw": -0.6998928697192437,
+      "lighting": 0,
+      "condition": "day",
+      "localPixels": {
+        "region": {
+          "x": 480,
+          "y": 386,
+          "width": 326,
+          "height": 39
+        },
+        "warmBrightPixels": 26
+      },
+      "screenshot": "galataport-kruvaziyer-gunduze-donus.png"
+    }
+  },
+  "worldRevision": "34d892c4d5601195",
+  "versionLinks": [
+    {
+      "label": "V1",
+      "value": "https://aatabarezz.github.io/marti-play/"
+    },
+    {
+      "label": "V2",
+      "value": "https://aatabarezz.github.io/marti-play-v2/"
+    },
+    {
+      "label": "V3",
+      "value": "./"
+    }
+  ]
+}

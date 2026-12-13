@@ -15,3 +15,24 @@ The yellow-legged gull calls are by Cedric MROCZKO, from [Wikimedia Commons](htt
 Weather data is from [Open-Meteo](https://open-meteo.com/). Astronomy Engine and Three.js are distributed under their bundled MIT notices.
 
 [V2 release notes and measurements](https://github.com/aatabarezz/marti-play-v2)
+
+## Canlı karşılaştırma ve ekran görüntüleri
+
+[Üç sürümün FPS tablosu, rubrik puanları ve eş rota kareleri](docs/v3/canli-rubrik.md) · [Ham FPS ölçümleri](docs/v3/canli-fps.json)
+
+![Canlı V3’te Barış Manço, sert rüzgâr](docs/v3/screenshots/baris-manco-sert-ruzgar.png)
+
+[V3 Sarayburnu](docs/v3/screenshots/v3-sarayburnu.png) · [V3 Karaköy](docs/v3/screenshots/v3-karakoy.png) · [Galataport gece](docs/v3/screenshots/galataport-kruvaziyer-gece.png) · [Galata yakın modeli](docs/v3/screenshots/galata-kulesi.png) · [Balat sokakları](docs/v3/screenshots/balat-sokak.png)
+
+## V3 geliştirme kaydı
+
+| Ölçüm | Değer |
+|---|---:|
+| Doğrulanan model | OpenAI GPT‑6.2 Sol |
+| Ana sohbet işlem modu | Ultrafast |
+| Ana turların toplam süresi | **55 dk 39 sn** |
+| Toplam model token’ı | **190.201.155** |
+| Tahmini Standard API karşılığı | **42,16 USD** |
+| Tüm isteklere Ultrafast tarifesi uygulanırsa | **126,48 USD** |
+
+Model, ayar ve fiyatlandırma ayrıntıları, tamamlanan V3 çalışmasının kapsamıyla birlikte kayıtlı. [Geliştirme kaydı](docs/v3/gelistirme-kaydi.md)
