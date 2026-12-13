@@ -18,9 +18,7 @@ Weather data is from [Open-Meteo](https://open-meteo.com/). Astronomy Engine and
 
 ## Canlı karşılaştırma ve ekran görüntüleri
 
-[Üç sürümün FPS tablosu, rubrik puanları ve eş rota kareleri](docs/v3/canli-rubrik.md) · [Ham FPS ölçümleri](docs/v3/canli-fps.json)
-
-Geliştirmede kullanılan Codex ayarı **V1 Lite**, **V2 Medium**, **V3 Ultra**.
+[V1 Lite, V2 Medium ve V3 Ultra · süre, token, maliyet, FPS ve rubrik](docs/v3/canli-rubrik.md#üç-sürüm-tek-tabloda) · [Ham FPS ölçümleri](docs/v3/canli-fps.json)
 
 ![Canlı V3’te Barış Manço, sert rüzgâr](docs/v3/screenshots/baris-manco-sert-ruzgar.png)
 
