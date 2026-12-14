@@ -10,7 +10,7 @@ const facadeFixtures={
   yeni:[[37,-32,0,14,0,2300],[-32,32,0,17,0,2400]],
   beylerbeyi:[[-52,10,-21,9,0,2300],[8,38,12,10,0,2100]],
   haydarpasa:[[-51,-30,-8,14,0,3400],[18,-53,8,17,0,3800]],
-  'haydarpasa-iskele':[[-13,-10,0,2,0,520],[13,11,0,3,0,520]],
+  'haydarpasa-iskele':[[-12,7.5,-2.45,2.55,2.0,185,0xffe5c6],[9,-7,2.6,2.05,-1.8,155]],
   'galatasaray-adasi':[[31,1,24,3,-20,500],[8,-32,16,3,-21,520]],
   'kadikoy-eski':[[-13,-14,-10,5,-4,630],[13,-14,10,5,-4,630]],
   'kadikoy-yeni':[[-23,-19,-17,4,-7,720],[24,-19,19,4,-7,720]],
@@ -43,8 +43,8 @@ export function landmarkLighting(scene,landmarks,objects,waterfront) {
     bridges.push(group);
     group.visible=false;
   }
-  function spot(group,from,to,intensity,distance=115) {
-    const light=new T.SpotLight(0xffce92,intensity,distance,.55,.58,2);
+  function spot(group,from,to,intensity,distance=115,color=0xffce92) {
+    const light=new T.SpotLight(color,intensity,distance,.55,.58,2);
     light.position.fromArray(from);
     light.target.position.fromArray(to);
     light.visible=false;
@@ -78,8 +78,8 @@ export function landmarkLighting(scene,landmarks,objects,waterfront) {
         spot(group,[x+radius+11,y+1.5,z+4],[x,y+height*.58,z],2250,75);
       }
     } else if(facadeFixtures[item.id]) {
-      for(const [x,z,tx,ty,tz,intensity] of facadeFixtures[item.id]) {
-        spot(group,[x,3,z],[tx,ty,tz],intensity);
+      for(const [x,z,tx,ty,tz,intensity,color] of facadeFixtures[item.id]) {
+        spot(group,[x,3,z],[tx,ty,tz],intensity,undefined,color);
       }
     } else continue;
     scene.add(group);
